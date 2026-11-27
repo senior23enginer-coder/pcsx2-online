@@ -81,3 +81,20 @@ Roadmap
 -------
 * Desync detection/correction;
 * Support more games.
+
+## Ficha del proyecto
+
+Copia histórica de PCSX2 Online, variante del emulador con juego en red.
+
+### Contenido
+
+- [plugins](./plugins), [pcsx2](./pcsx2), [common](./common), [fps2bios](./fps2bios), [CMakeLists.txt](./CMakeLists.txt), [fps2bios/Makefile](./fps2bios/Makefile), [pcsx2/CMakeLists.txt](./pcsx2/CMakeLists.txt), [tools/CMakeLists.txt](./tools/CMakeLists.txt), [locales/CMakeLists.txt](./locales/CMakeLists.txt).
+
+### Uso
+
+Consulta las instrucciones originales de compilación e instalación para esta revisión. Los requisitos dependen de la plataforma de destino.
+
+### Origen
+
+- [Repositorio de origen](https://github.com/miguelclaros23/pcsx2-online)
+- [Proyecto del que deriva](https://github.com/alexsharoff/pcsx2-online)
